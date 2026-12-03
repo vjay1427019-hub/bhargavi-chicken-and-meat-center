@@ -1,0 +1,16 @@
+{
+  "name": "Bhargavi Chicken & Mutton Center",
+  "short_name": "Bhargavi Meat",
+  "description": "Fresh Chicken, Eggs & Meat - Mallapur, Hyderabad (3 km Express Delivery)",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#b91c1c",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1046/1046751.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
